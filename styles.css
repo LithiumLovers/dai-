@@ -2188,21 +2188,13 @@ body {
 }
 
 /* =====================================================
-   RESPONSIVE
+   RESPONSIVE - MOBILE OPTIMIZED
    ===================================================== */
+
+/* Tablet - 1024px */
 @media (max-width: 1024px) {
-    .layout-selector {
-        flex-direction: column;
-        padding: 20px;
-    }
-
-    .layout-buttons {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
     .layout {
-        padding-top: 140px;
+        padding-top: 0;
     }
 
     .hero-minimalista,
@@ -2210,6 +2202,11 @@ body {
         grid-template-columns: 1fr;
         text-align: center;
         padding: 40px;
+        gap: 30px;
+    }
+
+    .hero-minimalista .hero-buttons {
+        justify-content: center;
     }
 
     .products-minimalista .products-grid,
@@ -2220,37 +2217,530 @@ body {
     .luxury-grid,
     .collections-vibrante .collections-grid {
         flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .categories-section {
+        flex-wrap: wrap;
+        padding: 40px;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .brands-grid {
+        flex-wrap: wrap;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
     }
 }
 
+/* Mobile Large - 768px */
 @media (max-width: 768px) {
-    .layout-btn .btn-text {
+
+    /* Theme Toggle */
+    .theme-toggle {
+        width: 55px;
+        height: 55px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 1.3rem;
+    }
+
+    .theme-toggle .toggle-label {
+        font-size: 0.5rem;
+    }
+
+    .theme-panel {
+        right: 20px;
+        bottom: 85px;
+        width: 260px;
+        padding: 20px;
+    }
+
+    /* Navigation - Minimalista */
+    .nav-minimalista {
+        padding: 15px 20px;
+    }
+
+    .nav-minimalista .nav-links {
         display: none;
     }
 
-    .nav-minimalista .nav-links,
+    .nav-minimalista .logo-text {
+        font-size: 1.4rem;
+        letter-spacing: 4px;
+    }
+
+    .nav-minimalista .logo-sub {
+        font-size: 0.55rem;
+        letter-spacing: 3px;
+    }
+
+    /* Navigation - Other layouts */
     .nav-vibrante .nav-links,
     .nav-luxo .nav-links-left,
     .nav-luxo .nav-links-right {
         display: none;
     }
 
-    .hero-minimalista .hero-content h1,
-    .hero-natural h1 {
+    .nav-vibrante {
+        padding: 15px 20px;
+    }
+
+    .nav-vibrante .logo-glow {
+        font-size: 1.4rem;
+    }
+
+    .nav-luxo {
+        padding: 20px;
+        gap: 0;
+    }
+
+    .nav-luxo .logo-text {
+        font-size: 1.8rem;
+    }
+
+    .nav-feminino,
+    .nav-natural {
+        padding: 15px 20px;
+    }
+
+    /* Hero - Minimalista */
+    .hero-minimalista {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+        min-height: auto;
+        gap: 30px;
+    }
+
+    .hero-minimalista .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-minimalista .hero-content p {
+        font-size: 1rem;
+    }
+
+    .hero-minimalista .hero-tag {
+        font-size: 0.75rem;
+        padding: 6px 15px;
+    }
+
+    .hero-minimalista .hero-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-minimalista .cta-btn {
+        width: 100%;
+        padding: 14px 30px;
+    }
+
+    .hero-minimalista .hero-visual {
+        height: 300px;
+        border-radius: 100px 100px 15px 15px;
+    }
+
+    .hero-minimalista .hero-visual .hero-img {
+        border-radius: 100px 100px 15px 15px;
+    }
+
+    /* Hero - Others */
+    .hero-feminino h1 {
         font-size: 2.5rem;
+    }
+
+    .hero-feminino h1 span {
+        font-size: 1.8rem;
+    }
+
+    .hero-feminino .hero-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-feminino .cta-btn {
+        width: 100%;
+    }
+
+    .hero-vibrante {
+        padding: 30px 20px;
     }
 
     .hero-vibrante h1 {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
+    }
+
+    .hero-vibrante .cta-neon {
+        width: 100%;
+        padding: 14px 30px;
     }
 
     .hero-luxo h1 {
-        font-size: 3rem;
+        font-size: 2.5rem;
+    }
+
+    .hero-luxo .cta-gold {
+        padding: 14px 35px;
+    }
+
+    .hero-natural h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-natural .cta-natural {
+        width: 100%;
+    }
+
+    /* Categories Section */
+    .categories-section {
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 20px;
+        gap: 15px;
+        margin-top: -20px;
+    }
+
+    .categories-section .category-card {
+        width: 100%;
+        padding: 25px 30px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        text-align: left;
+    }
+
+    .categories-section .cat-icon {
+        font-size: 2rem;
+        margin-bottom: 0;
+    }
+
+    .categories-section h3 {
+        margin-bottom: 2px;
     }
 
     .categories-feminino {
         flex-direction: column;
         align-items: center;
+        padding: 30px 20px;
+        gap: 15px;
+    }
+
+    .categories-feminino .category-card {
+        width: 100%;
+        padding: 25px;
+    }
+
+    /* Products Grid */
+    .products-minimalista {
+        padding: 40px 20px;
+    }
+
+    .products-minimalista h2 {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+
+    .products-minimalista .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .products-minimalista .product-card {
+        padding: 15px;
+    }
+
+    .products-minimalista .product-img {
+        height: 140px;
+    }
+
+    .products-minimalista .product-card h3 {
+        font-size: 1rem;
+    }
+
+    .products-minimalista .price {
+        font-size: 1rem;
+    }
+
+    .products-minimalista .add-btn {
+        padding: 10px 15px;
+        font-size: 0.75rem;
+    }
+
+    .section-header p {
+        font-size: 0.9rem;
+    }
+
+    .view-all-btn {
+        width: 100%;
+        padding: 14px 30px;
+    }
+
+    /* Products - Feminino */
+    .products-feminino {
+        padding: 40px 20px;
+    }
+
+    .products-feminino h2 {
+        font-size: 2rem;
+    }
+
+    .products-feminino .products-carousel {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .products-feminino .product-card {
+        width: 100%;
+    }
+
+    /* Collections - Vibrante */
+    .collections-vibrante {
+        padding: 40px 20px;
+    }
+
+    .collections-vibrante h2 {
+        font-size: 1.6rem;
+    }
+
+    .collections-vibrante .collections-grid {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .collection-card {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    /* Offers - Vibrante */
+    .offers-vibrante {
+        padding: 40px 20px;
+    }
+
+    .offers-vibrante .offers-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .offer-card {
+        width: 100%;
+    }
+
+    /* Products - Luxo */
+    .products-luxo {
+        padding: 40px 20px;
+    }
+
+    .products-luxo h2 {
+        font-size: 2rem;
+    }
+
+    .luxury-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .luxury-card {
+        width: 100%;
+    }
+
+    /* VIP Section */
+    .vip-section {
+        padding: 40px 20px;
+    }
+
+    .vip-card {
+        padding: 40px 25px;
+    }
+
+    .vip-card h3 {
+        font-size: 1.6rem;
+    }
+
+    /* Values - Natural */
+    .values-natural {
+        flex-direction: column;
+        gap: 20px;
+        padding: 40px 20px;
+    }
+
+    .value-card {
+        padding: 20px;
+    }
+
+    /* Products - Natural */
+    .products-natural {
+        padding: 40px 20px;
+    }
+
+    .products-natural h2 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    .natural-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .natural-card {
+        padding: 20px;
+    }
+
+    .natural-card button {
+        padding: 10px 20px;
+    }
+
+    /* Promo Banner */
+    .promo-banner {
+        padding: 50px 20px;
+    }
+
+    .promo-banner h2 {
+        font-size: 2.5rem;
+    }
+
+    .promo-banner p {
+        font-size: 1rem;
+    }
+
+    .promo-btn {
+        width: 100%;
+        padding: 14px 30px;
+    }
+
+    /* Brands Section */
+    .brands-section {
+        padding: 50px 20px;
+    }
+
+    .brands-section h2 {
+        font-size: 1.6rem;
+        margin-bottom: 30px;
+    }
+
+    .brands-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .brand-card {
+        padding: 20px;
+    }
+
+    .brand-logo {
+        font-size: 2.5rem;
+    }
+
+    /* Testimonials */
+    .testimonials-section {
+        padding: 50px 20px;
+    }
+
+    .testimonials-section h2 {
+        font-size: 1.6rem;
+        margin-bottom: 30px;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .testimonial-card {
+        padding: 25px;
+    }
+
+    /* Newsletter */
+    .newsletter-section {
+        padding: 50px 20px;
+    }
+
+    .newsletter-section h2 {
+        font-size: 1.6rem;
+    }
+
+    .newsletter-section .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-section .newsletter-form input,
+    .newsletter-section .newsletter-form button {
+        width: 100%;
+    }
+
+    .newsletter-natural {
+        padding: 50px 20px;
+    }
+
+    .newsletter-natural .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-natural .newsletter-form input,
+    .newsletter-natural .newsletter-form button {
+        width: 100%;
+    }
+
+    /* Footer */
+    .main-footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-categories {
+        display: none;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .payment-methods {
+        margin-top: 20px;
+    }
+}
+
+/* Mobile Small - 480px */
+@media (max-width: 480px) {
+    .hero-minimalista .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-feminino h1 {
+        font-size: 2rem;
+    }
+
+    .hero-feminino h1 span {
+        font-size: 1.5rem;
+    }
+
+    .hero-vibrante h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-luxo h1 {
+        font-size: 2rem;
+    }
+
+    .hero-natural h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-minimalista .hero-visual {
+        height: 250px;
     }
 
     .products-minimalista .products-grid,
@@ -2258,8 +2748,101 @@ body {
         grid-template-columns: 1fr;
     }
 
-    .footer-content {
-        grid-template-columns: 1fr;
-        text-align: center;
+    .products-minimalista .product-card,
+    .natural-card {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 15px;
+        text-align: left;
+    }
+
+    .products-minimalista .product-img,
+    .natural-card .product-img {
+        width: 100px;
+        height: 100px;
+        flex-shrink: 0;
+        margin-bottom: 0;
+    }
+
+    .products-minimalista .product-card>*:not(.product-img):not(.product-badge) {
+        flex: 1;
+    }
+
+    .product-badge {
+        top: 10px;
+        right: 10px;
+        font-size: 0.6rem;
+        padding: 3px 8px;
+    }
+
+    .promo-banner h2 {
+        font-size: 2rem;
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .brand-card {
+        padding: 15px;
+    }
+
+    .brand-logo {
+        font-size: 2rem;
+    }
+
+    .brand-name {
+        font-size: 0.8rem;
+    }
+
+    .vip-card h3 {
+        font-size: 1.4rem;
+    }
+
+    .footer-bottom p {
+        font-size: 0.75rem;
+    }
+}
+
+/* Touch-friendly enhancements */
+@media (hover: none) and (pointer: coarse) {
+
+    .products-minimalista .add-btn,
+    .natural-card button,
+    .luxury-card button,
+    .cta-btn,
+    .promo-btn,
+    .view-all-btn {
+        min-height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .theme-toggle {
+        min-width: 55px;
+        min-height: 55px;
+    }
+
+    .theme-panel .layout-btn {
+        min-height: 60px;
+    }
+}
+
+/* Landscape orientation fix */
+@media (max-height: 500px) and (orientation: landscape) {
+
+    .hero-minimalista,
+    .hero-feminino,
+    .hero-vibrante,
+    .hero-luxo,
+    .hero-natural {
+        min-height: auto;
+        padding: 30px 20px;
+    }
+
+    .hero-minimalista .hero-visual {
+        height: 200px;
     }
 }
