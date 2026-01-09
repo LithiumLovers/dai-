@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poloni Perfumaria - Beleza e Fragrâncias Exclusivas</title>
+    <meta name="description"
+        content="Poloni Perfumaria - Sua loja de perfumes, cosméticos e produtos de beleza. Natura, Avon e muito mais.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Dancing+Script:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Theme Toggle Button (Fixed) -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        🎨
+        <span class="toggle-label">Temas</span>
+    </button>
+
+    <!-- Theme Selection Panel -->
+    <div class="theme-panel" id="themePanel">
+        <h3>Escolha o Tema</h3>
+        <div class="theme-options">
+            <button class="layout-btn active" data-layout="minimalista">
+                <span class="theme-preview minimalista-preview"></span>
+                <span class="theme-name">Minimalista</span>
+                <span class="theme-desc">Elegante e clean</span>
+            </button>
+            <button class="layout-btn" data-layout="feminino">
+                <span class="theme-preview feminino-preview"></span>
+                <span class="theme-name">Feminino</span>
+                <span class="theme-desc">Romântico e delicado</span>
+            </button>
+            <button class="layout-btn" data-layout="vibrante">
+                <span class="theme-preview vibrante-preview"></span>
+                <span class="theme-name">Vibrante</span>
+                <span class="theme-desc">Moderno e ousado</span>
+            </button>
+            <button class="layout-btn" data-layout="luxo">
+                <span class="theme-preview luxo-preview"></span>
+                <span class="theme-name">Luxo</span>
+                <span class="theme-desc">Premium e sofisticado</span>
+            </button>
+            <button class="layout-btn" data-layout="natural">
+                <span class="theme-preview natural-preview"></span>
+                <span class="theme-name">Natural</span>
+                <span class="theme-desc">Orgânico e sustentável</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ============================================
+         LAYOUT 1: MINIMALISTA (DEFAULT)
+         ============================================ -->
+    <div class="layout layout-minimalista active" id="minimalista">
+        <nav class="nav-minimalista">
+            <div class="logo">
+                <span class="logo-text">POLONI</span>
+                <span class="logo-sub">PERFUMARIA</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#perfumes">Perfumes</a></li>
+                <li><a href="#cuidados">Cuidados</a></li>
+                <li><a href="#maquiagem">Maquiagem</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn" aria-label="Buscar">🔍</button>
+                <button class="icon-btn" aria-label="Favoritos">♡</button>
+                <button class="icon-btn cart-btn" aria-label="Carrinho">🛒 <span class="cart-count">3</span></button>
+            </div>
+        </nav>
+
+        <section class="hero-minimalista" id="inicio">
+            <div class="hero-content">
+                <span class="hero-tag">✨ Nova Coleção 2026</span>
+                <h1>Beleza que <em>Encanta</em></h1>
+                <p>Descubra fragrâncias exclusivas que revelam sua essência. Perfumes, cosméticos e produtos de beleza
+                    das melhores marcas.</p>
+                <div class="hero-buttons">
+                    <button class="cta-btn primary">Explorar Coleção</button>
+                    <button class="cta-btn secondary">Ver Ofertas</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-visual">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=500&h=600&fit=crop"
+                        alt="Perfumes elegantes" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="categories-section">
+            <div class="category-card" id="perfumes">
+                <div class="cat-icon">🌹</div>
+                <h3>Perfumes</h3>
+                <p>+250 fragrâncias exclusivas</p>
+            </div>
+            <div class="category-card" id="cuidados">
+                <div class="cat-icon">🧴</div>
+                <h3>Cuidados</h3>
+                <p>Skincare premium</p>
+            </div>
+            <div class="category-card" id="maquiagem">
+                <div class="cat-icon">💄</div>
+                <h3>Maquiagem</h3>
+                <p>Looks perfeitos</p>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon">🎁</div>
+                <h3>Kits Presente</h3>
+                <p>Combinações especiais</p>
+            </div>
+        </section>
+
+        <section class="products-minimalista">
+            <div class="section-header">
+                <h2>Nossos Favoritos</h2>
+                <p>Os produtos mais amados pelos nossos clientes</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <span class="product-badge">Bestseller</span>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=300&h=300&fit=crop"
+                            alt="Luna Rosé">
+                    </div>
+                    <h3>Luna Rosé</h3>
+                    <p class="product-brand">Natura</p>
+                    <p class="price">R$ 289,00</p>
+                    <button class="add-btn">Adicionar ao Carrinho</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=300&h=300&fit=crop"
+                            alt="Hidratante Sublime">
+                    </div>
+                    <h3>Hidratante Sublime</h3>
+                    <p class="product-brand">Avon</p>
+                    <p class="price">R$ 159,00</p>
+                    <button class="add-btn">Adicionar ao Carrinho</button>
+                </div>
+                <div class="product-card">
+                    <span class="product-badge new">Novo</span>
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=300&h=300&fit=crop"
+                            alt="Rouge Velvet">
+                    </div>
+                    <h3>Rouge Velvet</h3>
+                    <p class="product-brand">Avon</p>
+                    <p class="price">R$ 89,00</p>
+                    <button class="add-btn">Adicionar ao Carrinho</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=300&h=300&fit=crop"
+                            alt="Flor de Cerejeira">
+                    </div>
+                    <h3>Flor de Cerejeira</h3>
+                    <p class="product-brand">Natura</p>
+                    <p class="price">R$ 129,00</p>
+                    <button class="add-btn">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+            <div class="view-all">
+                <button class="view-all-btn">Ver Todos os Produtos →</button>
+            </div>
+        </section>
+
+        <section class="promo-banner">
+            <div class="promo-content">
+                <span class="promo-tag">🔥 Oferta Especial</span>
+                <h2>Até 40% OFF</h2>
+                <p>Em perfumes selecionados Natura e Avon</p>
+                <button class="promo-btn">Aproveitar Agora</button>
+            </div>
+        </section>
+
+        <section class="brands-section">
+            <h2>Nossas Marcas</h2>
+            <div class="brands-grid">
+                <div class="brand-card">
+                    <span class="brand-logo">🌿</span>
+                    <span class="brand-name">Natura</span>
+                </div>
+                <div class="brand-card">
+                    <span class="brand-logo">💜</span>
+                    <span class="brand-name">Avon</span>
+                </div>
+                <div class="brand-card">
+                    <span class="brand-logo">🌹</span>
+                    <span class="brand-name">O Boticário</span>
+                </div>
+                <div class="brand-card">
+                    <span class="brand-logo">✨</span>
+                    <span class="brand-name">Eudora</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials-section">
+            <h2>O que dizem nossos clientes</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Produtos originais e entrega super rápida! Recomendo demais a Poloni Perfumaria."</p>
+                    <div class="testimonial-author">
+                        <span class="author-avatar">👩</span>
+                        <div>
+                            <strong>Maria Silva</strong>
+                            <span>Cliente há 2 anos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Encontrei meu perfume favorito com o melhor preço. Atendimento excelente!"</p>
+                    <div class="testimonial-author">
+                        <span class="author-avatar">👨</span>
+                        <div>
+                            <strong>João Santos</strong>
+                            <span>Cliente há 1 ano</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Sempre compro meus kits de presente aqui. Embalagem linda e produtos de qualidade."</p>
+                    <div class="testimonial-author">
+                        <span class="author-avatar">👩</span>
+                        <div>
+                            <strong>Ana Paula</strong>
+                            <span>Cliente há 3 anos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section" id="contato">
+            <div class="newsletter-content">
+                <h2>💌 Receba Novidades e Ofertas</h2>
+                <p>Inscreva-se e ganhe 10% de desconto na sua primeira compra!</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Seu melhor e-mail" required>
+                    <button type="submit">Inscrever</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================
+         LAYOUT 2: FEMININO
+         ============================================ -->
+    <div class="layout layout-feminino" id="feminino">
+        <nav class="nav-feminino">
+            <button class="menu-btn" aria-label="Menu">☰</button>
+            <div class="logo">
+                <span class="logo-icon">🌷</span>
+                <span class="logo-text">Poloni</span>
+                <span class="logo-sub">Perfumaria</span>
+            </div>
+            <div class="nav-icons">
+                <button class="icon-btn">🔍</button>
+                <button class="icon-btn">🛒</button>
+            </div>
+        </nav>
+
+        <section class="hero-feminino">
+            <div class="hero-overlay">
+                <h1>Descubra sua <span>Essência</span></h1>
+                <p>Fragrâncias que revelam sua beleza interior</p>
+                <div class="hero-buttons">
+                    <button class="cta-btn primary">Ver Novidades</button>
+                    <button class="cta-btn secondary">Mais Vendidos</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories-feminino">
+            <div class="category-card">
+                <div class="cat-icon">🌸</div>
+                <h3>Perfumes</h3>
+                <p>+200 fragrâncias</p>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon">💄</div>
+                <h3>Maquiagem</h3>
+                <p>+150 produtos</p>
+            </div>
+            <div class="category-card">
+                <div class="cat-icon">🧴</div>
+                <h3>Cuidados</h3>
+                <p>+100 itens</p>
+            </div>
+        </section>
+
+        <section class="products-feminino">
+            <h2>Promoções Especiais</h2>
+            <div class="products-carousel">
+                <div class="product-card">
+                    <span class="badge">-20%</span>
+                    <div class="product-img"><span>💐</span></div>
+                    <h3>Bouquet Delicado</h3>
+                    <p class="old-price">R$ 320,00</p>
+                    <p class="price">R$ 256,00</p>
+                </div>
+                <div class="product-card">
+                    <span class="badge">-15%</span>
+                    <div class="product-img"><span>🌺</span></div>
+                    <h3>Rosa Imperial</h3>
+                    <p class="old-price">R$ 280,00</p>
+                    <p class="price">R$ 238,00</p>
+                </div>
+                <div class="product-card">
+                    <span class="badge">-30%</span>
+                    <div class="product-img"><span>🌷</span></div>
+                    <h3>Tulipa Encantada</h3>
+                    <p class="old-price">R$ 190,00</p>
+                    <p class="price">R$ 133,00</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================
+         LAYOUT 3: VIBRANTE
+         ============================================ -->
+    <div class="layout layout-vibrante" id="vibrante">
+        <nav class="nav-vibrante">
+            <div class="logo">
+                <span class="logo-glow">POLONI</span>
+                <span class="logo-sub">PERFUMARIA</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Perfumes</a></li>
+                <li><a href="#">Maquiagem</a></li>
+                <li><a href="#">Corpo</a></li>
+                <li><a href="#">Ofertas</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-btn">🔍</button>
+                <button class="cart-btn-v">🛒 <span>2</span></button>
+            </div>
+        </nav>
+
+        <section class="hero-vibrante">
+            <div class="hero-content">
+                <span class="tag-new">🔥 NOVIDADE</span>
+                <h1>Sua Beleza,<br><span class="gradient-text">Seu Poder</span></h1>
+                <p>Coleção exclusiva de primavera chegou!</p>
+                <button class="cta-neon">Explorar Agora →</button>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-products">
+                    <div class="float-item">💄</div>
+                    <div class="float-item">🌸</div>
+                    <div class="float-item">✨</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="collections-vibrante">
+            <h2>Coleções em <span>Destaque</span></h2>
+            <div class="collections-grid">
+                <div class="collection-card neon-pink">
+                    <h3>Floral Vibe</h3>
+                    <p>12 produtos</p>
+                    <button>Ver Mais</button>
+                </div>
+                <div class="collection-card neon-purple">
+                    <h3>Noite Mágica</h3>
+                    <p>8 produtos</p>
+                    <button>Ver Mais</button>
+                </div>
+                <div class="collection-card neon-blue">
+                    <h3>Fresh Summer</h3>
+                    <p>15 produtos</p>
+                    <button>Ver Mais</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="offers-vibrante">
+            <h2>🔥 Ofertas Especiais</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <span class="offer-badge">BESTSELLER</span>
+                    <div class="offer-img">💜</div>
+                    <h3>Intense Purple</h3>
+                    <p class="offer-price">R$ 149,90</p>
+                </div>
+                <div class="offer-card">
+                    <span class="offer-badge">-25%</span>
+                    <div class="offer-img">💖</div>
+                    <h3>Pink Dreams</h3>
+                    <p class="offer-price">R$ 189,90</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================
+         LAYOUT 4: LUXO
+         ============================================ -->
+    <div class="layout layout-luxo" id="luxo">
+        <nav class="nav-luxo">
+            <ul class="nav-links-left">
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Fragrâncias</a></li>
+            </ul>
+            <div class="logo-luxo">
+                <span class="logo-crown">👑</span>
+                <span class="logo-text">Poloni</span>
+                <span class="logo-sub">PERFUMARIA</span>
+            </div>
+            <ul class="nav-links-right">
+                <li><a href="#">Coleções</a></li>
+                <li><a href="#">Clube VIP</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero-luxo">
+            <div class="hero-content">
+                <span class="luxury-badge">✦ COLEÇÃO EXCLUSIVA ✦</span>
+                <h1>Luxo e<br><em>Sofisticação</em></h1>
+                <p>Fragrâncias que definem sua elegância</p>
+                <button class="cta-gold">Descobrir Agora</button>
+            </div>
+        </section>
+
+        <section class="vip-section">
+            <div class="vip-card">
+                <span class="vip-icon">💎</span>
+                <h3>Clube VIP</h3>
+                <p>Ofertas exclusivas, eventos privados e mais.</p>
+                <button class="vip-btn">Saiba Mais</button>
+            </div>
+        </section>
+
+        <section class="products-luxo">
+            <h2>Seleção <em>Premium</em></h2>
+            <div class="luxury-grid">
+                <div class="luxury-card">
+                    <div class="card-glow"></div>
+                    <div class="product-img">🥃</div>
+                    <h3>Oud & Gold</h3>
+                    <p class="desc">Eau de Parfum • 100ml</p>
+                    <p class="price">R$ 459,00</p>
+                    <button>Adicionar</button>
+                </div>
+                <div class="luxury-card">
+                    <div class="card-glow"></div>
+                    <div class="product-img">🌹</div>
+                    <h3>Rose d'Or</h3>
+                    <p class="desc">Eau de Parfum • 75ml</p>
+                    <p class="price">R$ 389,00</p>
+                    <button>Adicionar</button>
+                </div>
+                <div class="luxury-card">
+                    <div class="card-glow"></div>
+                    <div class="product-img">🖤</div>
+                    <h3>Noir Absolu</h3>
+                    <p class="desc">Eau de Parfum • 100ml</p>
+                    <p class="price">R$ 529,00</p>
+                    <button>Adicionar</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================
+         LAYOUT 5: NATURAL
+         ============================================ -->
+    <div class="layout layout-natural" id="natural">
+        <nav class="nav-natural">
+            <button class="menu-btn">☰</button>
+            <div class="logo">
+                <span class="logo-leaf">🌿</span>
+                <span class="logo-text">Poloni</span>
+                <span class="logo-sub">Perfumaria</span>
+            </div>
+            <div class="nav-icons">
+                <button class="icon-btn">🔍</button>
+                <button class="icon-btn">♥</button>
+                <button class="icon-btn">🛒</button>
+            </div>
+        </nav>
+
+        <section class="hero-natural">
+            <div class="hero-content">
+                <span class="eco-badge">🌱 100% Natural</span>
+                <h1>Beleza <em>Natural</em></h1>
+                <p>Produtos orgânicos e sustentáveis para seu bem-estar</p>
+                <button class="cta-natural">Conhecer Linha</button>
+            </div>
+            <div class="hero-decoration">
+                <span class="leaf leaf-1">🍃</span>
+                <span class="leaf leaf-2">🌿</span>
+                <span class="leaf leaf-3">🌱</span>
+            </div>
+        </section>
+
+        <section class="values-natural">
+            <div class="value-card">
+                <span class="value-icon">🌿</span>
+                <h3>Orgânico</h3>
+                <p>Ingredientes naturais certificados</p>
+            </div>
+            <div class="value-card">
+                <span class="value-icon">♻️</span>
+                <h3>Sustentável</h3>
+                <p>Embalagens recicláveis</p>
+            </div>
+            <div class="value-card">
+                <span class="value-icon">🐰</span>
+                <h3>Cruelty-Free</h3>
+                <p>Não testamos em animais</p>
+            </div>
+        </section>
+
+        <section class="products-natural">
+            <h2>Nossos <em>Favoritos</em></h2>
+            <div class="natural-grid">
+                <div class="natural-card">
+                    <div class="product-img">🧴</div>
+                    <h3>Sabonete de Argila</h3>
+                    <p class="price">R$ 39,00</p>
+                    <button>Adicionar ao Carrinho</button>
+                </div>
+                <div class="natural-card">
+                    <div class="product-img">🌻</div>
+                    <h3>Óleo Essencial</h3>
+                    <p class="price">R$ 54,00</p>
+                    <button>Adicionar ao Carrinho</button>
+                </div>
+                <div class="natural-card">
+                    <div class="product-img">🍯</div>
+                    <h3>Hidratante Mel</h3>
+                    <p class="price">R$ 78,00</p>
+                    <button>Adicionar ao Carrinho</button>
+                </div>
+                <div class="natural-card">
+                    <div class="product-img">🌸</div>
+                    <h3>Água Floral</h3>
+                    <p class="price">R$ 45,00</p>
+                    <button>Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-natural">
+            <div class="newsletter-content">
+                <h3>🌿 Receba Novidades</h3>
+                <p>Inscreva-se e ganhe 10% de desconto na primeira compra</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Seu melhor e-mail">
+                    <button type="submit">Inscrever</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <!-- ============================================
+         FOOTER (COMMON)
+         ============================================ -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Poloni Perfumaria</h3>
+                <p>Beleza e fragrâncias exclusivas desde 2020</p>
+                <div class="footer-contact">
+                    <p>📞 (11) 99999-9999</p>
+                    <p>📧 contato@poloniperfumaria.com.br</p>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Links Úteis</h4>
+                <a href="#">Sobre Nós</a>
+                <a href="#">FAQ</a>
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#">Trocas e Devoluções</a>
+            </div>
+            <div class="footer-categories">
+                <h4>Categorias</h4>
+                <a href="#">Perfumes Femininos</a>
+                <a href="#">Perfumes Masculinos</a>
+                <a href="#">Maquiagem</a>
+                <a href="#">Cuidados com a Pele</a>
+                <a href="#">Kits e Presentes</a>
+            </div>
+            <div class="footer-social">
+                <h4>Redes Sociais</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="WhatsApp">�</a>
+                    <a href="#" aria-label="TikTok">🎵</a>
+                </div>
+                <div class="payment-methods">
+                    <h4>Formas de Pagamento</h4>
+                    <p>💳 Cartão | 📱 Pix | 🏦 Boleto</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Poloni Perfumaria. Todos os direitos reservados. CNPJ: 00.000.000/0001-00</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
